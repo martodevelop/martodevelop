@@ -1,13 +1,12 @@
-### Hi there, I'm Antonio 👋
+### Hi there, I'm [Il Tuo Nome] 👋
 
-**AI Engineer** & **Ethical Hacker** passionate about the intersection between Artificial Intelligence, Machine Learning, and Offensive Cybersecurity.
+**AI Engineer** & **Ethical Hacker** working across low-level systems, cloud-native infrastructure, AI security, and offensive testing.
 
-- 🤖 **AI & ML:** Designing, fine-tuning, and deploying LLMs, RAG pipelines, and autonomous agents.
-- 🛡️ **Cybersecurity & Pentesting:** Web/Network penetration testing, vulnerability assessment, and red teaming.
-- ⚔️ **AI Security:** Researching adversarial attacks, prompt injection, and hardening AI systems against exploitation.
-- 🐧 **Environment:** Linux enthusiast (Arch/Hyprland) & open-source builder.
+- 🤖 **AI & ML:** LLMs, RAG pipelines, local inference, and adversarial AI / LLM security.
+- 🛡️ **Cybersecurity:** Network & web penetration testing, traffic analysis, and vulnerability research.
+- ⚙️ **Systems & Cloud-Native:** Low-level programming in **C/C++**, tooling & ML workflows in **Python**, automation via **Bash**, and container orchestration with **Kubernetes**.
+- 🐧 **Environment:** Linux (Arch / Hyprland) & open-source workflows.
 
-#### 🛠️ Tech & Security Stack
-`Python` • `PyTorch` • `LangChain` • `Ollama` • `Kali Linux` • `Burp Suite` • `Docker` • `Bash` • `Lua`
-
+#### 🛠️ Languages, Cloud & Security Stack
+`C` • `C++` • `Python` • `Bash` • `Kubernetes` • `Docker` • `Nmap` • `Burp Suite` • `Wireshark` • `Kali Linux` • `PyTorch` • `LangChain` • `Ollama` • `Lua`
 
