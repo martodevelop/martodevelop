@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Antonio 👋
 
-<!--
-**martodevelop/martodevelop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer** & **Ethical Hacker** passionate about the intersection between Artificial Intelligence, Machine Learning, and Offensive Cybersecurity.
 
-Here are some ideas to get you started:
+- 🤖 **AI & ML:** Designing, fine-tuning, and deploying LLMs, RAG pipelines, and autonomous agents.
+- 🛡️ **Cybersecurity & Pentesting:** Web/Network penetration testing, vulnerability assessment, and red teaming.
+- ⚔️ **AI Security:** Researching adversarial attacks, prompt injection, and hardening AI systems against exploitation.
+- 🐧 **Environment:** Linux enthusiast (Arch/Hyprland) & open-source builder.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech & Security Stack
+`Python` • `PyTorch` • `LangChain` • `Ollama` • `Kali Linux` • `Burp Suite` • `Docker` • `Bash` • `Lua`
+
+
